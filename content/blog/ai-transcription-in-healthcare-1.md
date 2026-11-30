@@ -20,6 +20,8 @@ summary: >-
 ---
 **The Robodebt crisis showed what happens when our government allows automated systems to make decisions about people’s lives without any safeguards. Three years after the Royal Commission told the government how to stop it from happening again, they have still not fixed the problem.**
 
+Join our campaign now as we push for a single ADM standard for the whole of government. 
+
 <link href='https://actionnetwork.org/css/style-embed-whitelabel-v3.css' rel='stylesheet' type='text/css' /><script src='https://actionnetwork.org/widgets/v6/form/right-to-refuse-ai-scribes-in-healthcare-2?format=js&source=widget'></script><div id='can-form-area-right-to-refuse-ai-scribes-in-healthcare-2' style='width: 100%'><!-- this div is the target for our HTML insertion --></div>
 
 The ABC has just released ‘[Shakedown](https://iview.abc.net.au/show/shakedown)’, a TV dramatisation of the shocking events that constitute Robodebt. 
